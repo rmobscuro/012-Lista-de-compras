@@ -10,6 +10,52 @@
   <title>Lista de compras</title>
 </head>
 <body>
+  <main class="container">
+    <a href="#" id="logo" class="flex desktop">
+      <img src="assets/logo.png" alt="Ligo Quicklist">
+    </a>
+
+    <div id="go-back" class="flex">
+      <a href="#">&lt;- Voltar</a>
+      <h1>Compras da semana</h1>
+    </div>
+
+
+    <form>
+      <div id="addItem" class="flex">
+        <input type="text" name="item" id="item" placeholder="Adicionar um novo item">
+        <button type="submit">Adicionar item</button>
+      </div>
+      <ul id="List">
+        <li class="itemList">
+          <input type="checkbox">
+          <span>Pão de forma</span>
+          <img src="assets/recycle.svg" alt="Lixeira">
+        </li>
+        
+        <li class="itemList">
+          <input type="checkbox">
+          <span>Café preto</span>
+          <img src="assets/recycle.svg" alt="Lixeira">
+        </li>
+
+        <li class="itemList">
+          <input type="checkbox">
+          <span>Suco de laranja</span>
+          <img src="assets/recycle.svg" alt="Lixeira">
+        </li>
+
+        <li class="itemList">
+          <input type="checkbox">
+          <span>Bolacha</span>
+          <img src="assets/recycle.svg" alt="Lixeira">
+        </li>
+      </ul>
+
+    </form>
+
+
+  </main>
   
   <script src="scripts.js"></script>
 </body>
