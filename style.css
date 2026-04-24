@@ -166,6 +166,11 @@ h1 {
       }
     }
   }
+
+  .completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
 }
 
 .alertRemove {
@@ -197,6 +202,7 @@ h1 {
   .desktop {
     display: none;
   }
+
   #addItem {
     flex-direction: column;
   }
