@@ -69,41 +69,46 @@ h1 {
   color: var(--content-primary);
 }
 
-input {
-  height: 2.75rem;
-  width: 100%;
-  border-radius: 0.75rem;
-  border: 2px solid var(--border-primary);
-  background-color: var(--bg-secondary);
-  padding-inline: 1.125rem;
-
-  &:hover {
-    border-color: var(--border-hover);
+#addItem {
+  flex-direction: row;
+  
+  input {
+    height: 2.75rem;
+    width: 100%;
+    border-radius: 0.75rem;
+    border: 2px solid var(--border-primary);
+    background-color: var(--bg-secondary);
+    padding-inline: 1.125rem;
+  
+    &:hover {
+      border-color: var(--border-hover);
+    }
+  
+    &:focus-within {
+      border-color: var(--color-brand);
+      outline: none;
+    }
+  
+    &::placeholder {
+      color: var(--content-tertiary);
+      font: var(--ff-p);
+    }
+  }
+  
+  button {
+    height: 2.75rem;
+    min-width: 10rem;
+    font: var(--ff-label);
+    background-color: var(--color-brand);
+    color: var(--always-white);
+    border-radius: 0.75rem;
+    border: none;
+  
+    &:hover {
+      background-color: var(--color-brand-hover);
+    }
   }
 
-  &:focus-within {
-    border-color: var(--color-brand);
-    outline: none;
-  }
-
-  &::placeholder {
-    color: var(--content-tertiary);
-    font: var(--ff-p);
-  }
-}
-
-button {
-  height: 2.75rem;
-  min-width: 10rem;
-  font: var(--ff-label);
-  background-color: var(--color-brand);
-  color: var(--always-white);
-  border-radius: 0.75rem;
-  border: none;
-
-  &:hover {
-    background-color: var(--color-brand-hover);
-  }
 }
 
 #List {
@@ -161,5 +166,14 @@ button {
         }
       }
     }
+  }
+}
+
+@media (max-width: 40rem) {
+  .desktop {
+    display: none;
+  }
+  #addItem {
+    flex-direction: column;
   }
 }
