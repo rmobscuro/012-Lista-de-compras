@@ -1,4 +1,4 @@
-// Selecionar elementos
+// Variáveis para selecionar elementos
 const form = document.querySelector('form');
 const input = document.getElementById('item');
 const list = document.getElementById('List');
@@ -31,22 +31,14 @@ form.addEventListener('submit', (event) => {
 });
 
 // Evento para marcar/desmarcar item como concluído
-list.addEventListener('change', (event) => {
-  if (event.target.type === 'checkbox') {
-    const li = event.target.parentElement;
+list.addEventListener('change', (event) => {  // O 'change' detecta a mudança no checkbox
+  if (event.target.type === 'checkbox') { // O .target identifica qual checkbox foi alterado
+    const li = event.target.parentElement; // O .parentElement seleciona o elemento pai do checkbox, que é o <li>
     if (event.target.checked) {
       li.classList.add('completed');
     } else {
       li.classList.remove('completed');
     }
-  }
-});
-
-// Evento para remover item ao clicar na lixeira
-list.addEventListener('click', (event) => {
-  if (event.target.alt === 'Lixeira') {
-    event.target.parentElement.remove();
-    showAlert();
   }
 });
 
@@ -57,6 +49,14 @@ function showAlert() {
     alertDiv.classList.add('hide');
   }, 3000); // Esconde após 3 segundos
 }
+
+// Evento para remover item ao clicar na lixeira
+list.addEventListener('click', (event) => {
+  if (event.target.alt === 'Lixeira') {
+    event.target.parentElement.remove();
+    showAlert(); // Chama a função para mostrar o alerta de remoção
+  }
+});
 
 // Evento para fechar alerta ao clicar no X
 closeBtn.addEventListener('click', () => {
